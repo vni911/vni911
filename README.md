@@ -11,14 +11,13 @@
 
 
 -  Name : Kim JeongUn
--  Birth Date : 2002/09/11
 -  Nation : Republic of Korea(ROK)
 -  Major : Statistics & Computer Science - DA
 -  Email : rlawjddns02@gmail.com
 -  School : Yeungnam Univ.
 -  Interest : Retrieval-Augmented Generatiuon(RAG) Research/Study
 -  Portfolio : <a href="https://daffy-bestseller-00c.notion.site/Kim-Jeong-Un-s-Portfolio-30b625d0c5ce80ea964fd011d708ae12?pvs=74">**Vni Portfolio Notion Pages**</a>
-
+-  MCT(Microsoft Certified Trainer) | 2026.12 -
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vni911&theme=transparent" width="30%" alt="vni911 GitHub 통계 - transparent" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vni911&theme=transparent" width="62%" alt="vni911 GitHub 활동 그래프 - transparent" />
